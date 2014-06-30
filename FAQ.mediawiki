@@ -1,17 +1,10 @@
-#summary Frequently Asked Questions
-#labels Featured
-#sidebar Sidebar
-
-*Table of contents:*
-<wiki:toc />
-
 === What is the purpose of this project? ===
 
 There are [http://wikiindex.org thousands of wikis] in the Internet. Everyday a few of them are lost, due to lack of backups. People download tons of films and music. Wikis, most of them published under free licenses, disappear from time to time because nobody grabbed a copy of them. That is a shame.
 
 === What do a wiki backup contain? ===
 
-A wiki backup (and those in *AvailableBackups* page) contain the text of the wikis and/or their images. Passwords or user accounts related information are *NOT* included. Read about the license of these materials below.
+A wiki backup (and those in the [[Available Backups]] page) contain the text of the wikis and/or their images. Passwords or user accounts related information are '''NOT''' included. Read about the license of these materials below.
 
 === What is the license of the texts and the files contained in the backups? ===
 
@@ -19,7 +12,7 @@ Every wiki has its own license.
 
 Usually, wikis use free licenses like [http://creativecommons.org Creative Commons] or [http://en.wikipedia.org/wiki/GNU_Free_Documentation_License GFDL], but some wikis may have non-free content. For an exact answer, you must visit the wiki site and check the license (probably, at the bottom of the wiki page).
 
-The licenses of the images are a bit more complex. Every image may have a different license. Again, check the wiki and/or every _.desc_ file inside the '_images_' directory in the backup. If the uploader did it correctly, the '_.desc_' file must contain the author, date, and license details of the image.
+The licenses of the images are a bit more complex. Every image may have a different license. Again, check the wiki and/or every ''.desc'' file inside the "''images''" directory in the backup. If the uploader did it correctly, the "''.desc''" file must contain the author, date, and license details of the image.
 
 === I am a wiki administrator with shell access. How can I backup my wiki? ===
 
@@ -31,7 +24,9 @@ You can use [http://meta.wikimedia.org/wiki/Help:Export Special:Export]. There i
 
 === I am a wiki user. How can I backup the entire wiki? ===
 
-You can use [http://meta.wikimedia.org/wiki/Help:Export Special:Export] over all the pages. Or use a [http://code.google.com/p/wikiteam/source/checkout WikiTeam] tool (dumpgenerator.py). *Read the NewTutorial.*
+You can use [http://meta.wikimedia.org/wiki/Help:Export Special:Export] over all the pages or use our [https://github.com/WikiTeam/wikiteam/blob/master/dumpgenerator.py backup generation tool] (dumpgenerator.py).
+
+For more information, please read our [[Tutorial]].
 
 === What is that .7z format? Why do you use it? ===
 
@@ -43,7 +38,7 @@ Use the [http://www.mediawiki.org/wiki/Manual:ImportDump.php importDump.php]. Re
 
 === I would like to help you. How can I do it? ===
 
-You can help [http://code.google.com/p/wikiteam/adminIssues reporting broken links, bugs, new wikis or making suggestions]. Thanks.
+You can help [https://github.com/WikiTeam/wikiteam/issues reporting broken links, bugs, new wikis or making suggestions]. Thanks.
 
 === Can I download a Wikipedia/Wikia backup? ===
 
@@ -53,4 +48,4 @@ Some other projects publish their backups too (although most of them publish onl
 
 *If a project publishes dumps, you don't have to use dumpgenerator.py*. Just download the dumps they offer, handy or using our download managers (see below).
 
-*New!* We have developed Wikipedia/Wikia download managers. See [http://code.google.com/p/wikiteam/source/browse/trunk/wikipediadownloader.py wikipediadownloader.py] and [http://code.google.com/p/wikiteam/source/browse/trunk/wikiadownloader.py wikiadownloader.py].
+*New!* We have developed Wikipedia/Wikia download managers. See [https://github.com/WikiTeam/wikiteam/blob/master/wikipediadownloader.py wikipediadownloader.py] and [https://github.com/WikiTeam/wikiteam/blob/master/wikiadownloader.py wikiadownloader.py].
