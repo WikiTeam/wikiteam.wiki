@@ -1,3 +1,4 @@
+* [[Home|Main Page]]
 * [[News]]
 * [[Tutorial]]
 * [[FAQ]]
