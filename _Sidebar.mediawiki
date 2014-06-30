@@ -1,0 +1,14 @@
+* [[News]]
+* [[Tutorial]]
+* [[FAQ]]
+* '''Software'''
+** [https://github.com/WikiTeam/wikiteam/blob/master/dumpgenerator.py dumpgenerator.py] ([https://raw.githubusercontent.com/WikiTeam/wikiteam/master/dumpgenerator.py raw])
+** [https://github.com/WikiTeam/wikiteam/blob/master/wikipediadownloader.py wikipediadownloader.py] ([http://wikiteam.googlecode.com/svn/trunk/wikipediadownloader.py raw])
+* '''Collections'''
+** [[Available Backups]]
+* '''Community'''
+** [[TaskForce|Task force]]
+** [[ToDo]]
+* [[Research]]
+* [[SpeedyDeletion]]
+* [[WikiFarms]]
