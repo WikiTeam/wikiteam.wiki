@@ -30,7 +30,7 @@ For more information, please read our [[Tutorial]].
 
 === What is that .7z format? Why do you use it? ===
 
-7z is a compressed archive file format. I use it because it is free (GPL) and it has a high compression ratio. [http://en.wikipedia.org/wiki/7z Read about it] in Wikipedia. There are software for [http://www.7-zip.org Windows] and [http://p7zip.sourceforge.net GNU/Linux] (_sudo apt-get install p7zip_).
+7z is a compressed archive file format. I use it because it is free (GPL) and it has a high compression ratio. [http://en.wikipedia.org/wiki/7z Read about it] in Wikipedia. There are software for [http://www.7-zip.org Windows] and [http://p7zip.sourceforge.net GNU/Linux] (''sudo apt-get install p7zip'').
 
 === How can I import a XML dump? ===
 
@@ -46,6 +46,6 @@ Yes, you can. Wikimedia Foundation publishes dumps from time to time, so you don
 
 Some other projects publish their backups too (although most of them publish only text, no images): [http://en.citizendium.org/wiki/CZ:Downloads Citizendium], [http://en.gentoo-wiki.com/wiki/Gentoo_Linux_Wiki:Backup Gentoo Linux Wiki], [http://www.omegawiki.org/Development OmegaWiki], [http://wiki.osdev.org/OSDev_Wiki:About OSDev], [http://wiki-stats.wikia.com Wikia], [http://dumps.wikifur.com WikiFur], [http://www.wikivoyage.org/general/Wikivoyage_General:XML_dumps Wikivoyage].
 
-*If a project publishes dumps, you don't have to use dumpgenerator.py*. Just download the dumps they offer, handy or using our download managers (see below).
+'''If a project publishes dumps, you don't have to use dumpgenerator.py'''. Just download the dumps they offer, handy or using our download managers (see below).
 
-*New!* We have developed Wikipedia/Wikia download managers. See [https://github.com/WikiTeam/wikiteam/blob/master/wikipediadownloader.py wikipediadownloader.py] and [https://github.com/WikiTeam/wikiteam/blob/master/wikiadownloader.py wikiadownloader.py].
+'''New!''' We have developed Wikipedia/Wikia download managers. See [https://github.com/WikiTeam/wikiteam/blob/master/wikipediadownloader.py wikipediadownloader.py] and [https://github.com/WikiTeam/wikiteam/blob/master/wikiadownloader.py wikiadownloader.py].
