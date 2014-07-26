@@ -1,3 +1,7 @@
+Welcome to the '''WikiTeam''' documentation wiki! We are a group dedicated to archiving wikis around the Internet, and you are invited to be part of it! [[Tutorial|Find out more]].
+
+----
+
 * [[Home|Main Page]]
 * [[News]]
 * [[Tutorial]]
