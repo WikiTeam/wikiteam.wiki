@@ -32,7 +32,7 @@ Sketch:
 * Generate list of titles (XML-RPC)
  * Use 'wiki.getAllPages' or 'dokuwiki.getPagelist' (is this restricted to single NS at a time?). (TODO: determine if this is usable)
 * Generate list of titles (do=index or ajax.php)
- * Try to load [/lib/exe/ajax.php call=index](https://www.dokuwiki.org/lib/exe/ajax.php?call=index) [exists in newer versions) or (do=index](https://www.dokuwiki.org/?do=index) (present since first release)
+ * Try to load [/lib/exe/ajax.php call=index](https://www.dokuwiki.org/lib/exe/ajax.php?call=index) (exists in newer versions) or [do=index](https://www.dokuwiki.org/?do=index) (present since first release)
  * Recursively, for each namespace, load the appropriate sub-index, adding each title to a list.
  * Add root pages to list.
 * Generate list of media/files/uploads
