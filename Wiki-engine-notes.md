@@ -37,7 +37,7 @@ Sketch:
  * Add root pages to list.
 * Generate list of media/files/uploads
  * Check for [/lib/exe/mediamanager.php](https://www.dokuwiki.org/lib/exe/mediamanager.php) or [do=media](https://www.dokuwiki.org/?do=media)
-  * If it exists, use it recursively in each namespace, collecting a list of all file names [or just downloading each) e.g. (?ns=n1:ns2](https://www.dokuwiki.org/lib/exe/mediamanager.php?ns=plugin:data)
+  * If it exists, use it recursively in each namespace, collecting a list of all file names (or just downloading each) e.g. [?ns=n1:ns2](https://www.dokuwiki.org/lib/exe/mediamanager.php?ns=plugin:data)
   * Extract file details from [/lib/exe/detail.php](https://www.dokuwiki.org/lib/exe/detail.php?media=aclexample.png) or [do=media](https://www.dokuwiki.org/start?do=media&image=aclexample.png&ns=)
   * Or /lib/exe/ajax.php call=medialist on each namespace?
   * Or [XML-RPC](https://www.dokuwiki.org/devel:xmlrpc#wikigetattachments)?
