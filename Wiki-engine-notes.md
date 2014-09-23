@@ -1,21 +1,33 @@
 # MediaWiki
+
 ## List of wikis
+
 Already exists.
+
 ## Dump algorithm
+
 Already exists.
+
 ## Dump format.
+
 MediaWiki XML dump + extras. Notes:
+
 * https://meta.wikimedia.org/wiki/Help:Export
 * https://www.mediawiki.org/wiki/Manual:Importing_XML_dumps
 
 # DokuWiki
+
 ## List of wikis
+
 * https://www.dokuwiki.org/dokuinstall
 * https://wappalyzer.com/applications/dokuwiki
 * http://wikiindex.org/Category:DokuWiki
 * More: Google "Powered by DokuWiki" or inurl:doku.php
+
 ## Dump algorithm
+
 Sketch:
+
 * Check [https://www.dokuwiki.org/devel:xmlrpc](XML-RPC) API availability.
 * Generate list of titles (XML-RPC)
  * Use 'wiki.getAllPages' or 'dokuwiki.getPagelist' (is this restricted to single NS at a time?). (TODO: determine if this is usable)
@@ -39,6 +51,7 @@ Sketch:
  * Note: In recent DokuWiki releases, it is not possible to get the version.
  * Download [https://www.dokuwiki.org/?do=check](do=check)
  * Try to preview a page with the following content ([https://www.dokuwiki.org/plugin:info](example output)):
+
 ```
 ====== ~~INFO:syntaxmodes~~ ======
 ~~INFO:syntaxmodes~~
@@ -63,6 +76,7 @@ Sketch:
 ====== ~~INFO:version~~ ======
 ~~INFO:version~~
 ```
+
 ## Dump format
 Compressed [https://www.dokuwiki.org/devel:dirlayout](data) directory. cache, index, locks, tmp probably not needed.
 
@@ -70,10 +84,12 @@ Compressed [https://www.dokuwiki.org/devel:dirlayout](data) directory. cache, in
 ...
 
 # UseModWiki, OddMuseWiki, etc.
+
 ## List of wikis
 * http://www.usemod.com/cgi-bin/wiki.pl?SiteList
 * http://wikiindex.org/Category:UseModWiki
 * More: Google "displaying wiki version", "Index of all pages" "pages found", "This page is read-only" "View other revisions", "Edit this page" "View other revisions", wiki inurl:wiki.pl
+
 ## Dump algorithm
 * Check if raw=1 is available.
 * Get list of pages
@@ -91,5 +107,6 @@ Compressed [https://www.dokuwiki.org/devel:dirlayout](data) directory. cache, in
  * Save image.
 * Save site version/metadata.
  * Save action=version. In UseModWiki, this is not very useful, but it's cool to have for Oddmuse. Example: http://communitywiki.org/?action=version
+
 ## Dump format
 http://www.usemod.com/cgi-bin/wiki.pl?DataBase
