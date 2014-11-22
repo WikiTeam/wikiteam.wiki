@@ -111,14 +111,14 @@ It is suggested that you use the following file-naming convention: domainorg-201
 
 === Automatic ===
 
-[https://code.google.com/p/wikiteam/source/browse/trunk/batchdownload/launcher.py launcher.py] does all this automatically for you; especially useful for multiple wikis at once (it takes a text list of wikis as input): see "Download a list of wikis" below.
+[https://github.com/WikiTeam/wikiteam/blob/master/batchdownload/launcher.py launcher.py] does all this automatically for you; especially useful for multiple wikis at once (it takes a text list of wikis as input): see "Download a list of wikis" below.
 
 =Publishing the dump=
 And of course, you then have to release your dumps! You can easily do so on the [https://archive.org/details/wikiteam Internet Archive's wikiteam collection]. [http://archive.org/account/login.php Login] or register first.
 
 == Automatic publishing ==
 
-Normally, you can just use [https://code.google.com/p/wikiteam/source/browse/trunk/uploader.py uploader.py] (especially if you have multiple wikis): the script takes the filename of a list of wikis as argument and uploads their dumps to archive.org.
+Normally, you can just use [https://github.com/WikiTeam/wikiteam/blob/master/uploader.py uploader.py] (especially if you have multiple wikis): the script takes the filename of a list of wikis as argument and uploads their dumps to archive.org.
 If you've used launcher.py or followed the instructions above closely, you only need to:
 # [http://www.archive.org/account/s3.php Retrieve your S3 keys], save them one per line (in the order provided) on a `keys.txt` file in same directory as uploader.py;
 # Run the script like `python uploader.py mywikis`, where `mywikis` is the filename of a list of the api.php URL(s) of the wiki(s) to upload, one per line.
@@ -141,7 +141,7 @@ Advanced tips:
 # Beware that if you specify a non-Creative Commons license in the licenseurl parameter, due to a bug, you won't be able to edit the item metadata via the graphical interface any longer, so put all the details from the start.
 
 =Download a list of wikis=
-A script has been created to mass download lists of wikis, initially for the TaskForce: [http://wikiteam.googlecode.com/svn/trunk/batchdownload/launcher.py launcher.py]. 
+A script has been created to mass download lists of wikis, initially for the TaskForce: [https://github.com/WikiTeam/wikiteam/blob/master/batchdownload/launcher.py launcher.py]. 
 
 Just place it in the same directory as dumpgenerator.py and run it like this: '''python launcher.py mylist.txt'''. The list must contain URLs to the [https://www.mediawiki.org/wiki/API:Main_page#The_endpoint api.php] of each wiki you have to download, one per line.
 
