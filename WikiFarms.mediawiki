@@ -3,6 +3,8 @@
 We collect [https://github.com/WikiTeam/wikiteam/tree/master/listsofwikis lists of wikifarms wikis]. If you know about a wiki which is missing in the lists, please, leave a comment. See also the [https://wikiapiary.com/wiki/Farm:Main_Page Wikiapiary wikifarms list].
 
 === MediaWiki ===
+
+* [http://wayback.archive.org/web/20090301060338/http://bluwiki.com/go/Main_Page BluWiki] (offline)
 * [http://editthis.info EditThis.info] (online but flaky, pending archive)
 * elwiki.com (offline and lost)
 * [https://meta.orain.org Orain] (online, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
