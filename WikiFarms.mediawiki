@@ -4,13 +4,6 @@ We collect [https://github.com/WikiTeam/wikiteam/tree/master/listsofwikis lists 
 
 === MediaWiki ===
 
-
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
-
 * [http://wayback.archive.org/web/20090301060338/http://bluwiki.com/go/Main_Page BluWiki] (offline)
 * [http://editthis.info EditThis.info] (online but flaky, pending archive)
 * elwiki.com (offline and lost)
