@@ -156,4 +156,4 @@ Read http://www.mediawiki.org/wiki/Manual:Importing_XML_dumps and http://www.med
 =Further help=
 Remember you always can see the inline help with ''--help'' parameter.
 
-If you have further questions, you can send a message to our [http://groups.google.com/group/wikiteam-discuss mailing list]. If you detect any error, [http://code.google.com/p/wikiteam/issues/list report an issue]. '''Be bold!'''
+If you have further questions, you can send a message to our [http://groups.google.com/group/wikiteam-discuss mailing list]. If you detect any error, [https://github.com/WikiTeam/wikiteam/issues report an issue]. '''Be bold!'''
