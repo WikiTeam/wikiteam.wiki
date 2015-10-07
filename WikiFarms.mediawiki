@@ -7,8 +7,6 @@ You can find information about wikifarms here:
 
 === MediaWiki ===
 
-* battlestarwiki.org (50k pages, 8 wikis) (offline and lost)
-* [http://wayback.archive.org/web/20090301060338/http://bluwiki.com/go/Main_Page BluWiki] (offline)
 * [https://meta.orain.org Orain] (offline, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
 * Sourceforge: subdomains and sourceforge.net/apps/mediawiki/`*` (online, [https://archive.org/search.php?query=sourceforge%20wiki mostly archived])
 * [http://wiki.wiki Wiki.Wiki] [https://wiki.wiki/Directory ~100 wikis] (online, Hydriz contacted them to publish dumps, waiting for response)
