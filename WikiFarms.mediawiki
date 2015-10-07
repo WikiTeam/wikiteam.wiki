@@ -12,8 +12,6 @@ You can find information about wikifarms here:
 * [https://meta.orain.org Orain] (offline, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
 * Sourceforge: subdomains and sourceforge.net/apps/mediawiki/`*` (online, [https://archive.org/search.php?query=sourceforge%20wiki mostly archived])
 * [http://wiki.wiki Wiki.Wiki] [https://wiki.wiki/Directory ~100 wikis] (online, Hydriz contacted them to publish dumps, waiting for response)
-* [http://wiki-site.com Wiki-site.com] by [http://www.active.co.il/english.html ActiveTech] (online but flaky, pending archive)
-* [http://wikihub.ssu.lt WikiHub] (online, [https://archive.org/details/wikifarm-wikihub.ssu.lt-20131110 archived])
 
 === Not MediaWiki ===
 * Wik.is (offline)
