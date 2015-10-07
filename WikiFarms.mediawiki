@@ -5,15 +5,6 @@ You can find information about wikifarms here:
 * [https://wikiapiary.com/wiki/Farm:Main_Page Wikiapiary wikifarms list]
 * [http://archiveteam.org/index.php?title=WikiTeam#Wikifarms Our coordination page in Archive Team]
 
-=== MediaWiki ===
-
-* [https://meta.orain.org Orain] (offline, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
-* Sourceforge: subdomains and sourceforge.net/apps/mediawiki/`*` (online, [https://archive.org/search.php?query=sourceforge%20wiki mostly archived])
-* [http://wiki.wiki Wiki.Wiki] [https://wiki.wiki/Directory ~100 wikis] (online, Hydriz contacted them to publish dumps, waiting for response)
-
-=== Not MediaWiki ===
-* Wik.is (offline)
-
 == Other wikifarms lists ==
 * http://c2.com/cgi/wiki?WikiFarms
 
