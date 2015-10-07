@@ -9,7 +9,7 @@ You can find information about wikifarms here:
 
 * battlestarwiki.org (50k pages, 8 wikis) (offline and lost)
 * [http://wayback.archive.org/web/20090301060338/http://bluwiki.com/go/Main_Page BluWiki] (offline)
-* [https://meta.orain.org Orain] (online, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
+* [https://meta.orain.org Orain] (offline, [https://archive.org/details/wikifarm-orain.org-20130824 archived], [https://meta.orain.org/wiki/Database_list domain list])
 * [https://web.archive.org/web/20071213030040/http://scribblewiki.com/main.php ScribbleWiki] (offline and lost)
 * Sourceforge: subdomains and sourceforge.net/apps/mediawiki/`*` (online, [https://archive.org/search.php?query=sourceforge%20wiki mostly archived])
 * [http://tropicalwikis.com TropicalWikis] [http://www.tropicalwikis.com/wiki/Special:Farmer/list 100+ wikis] (offline, allegedly pending move to Orain)
