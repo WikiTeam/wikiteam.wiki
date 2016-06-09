@@ -11,7 +11,7 @@
 * '''[https://archive.org/details/shoutwiki.com ShoutWiki wikifarm August 2011]''' backup (397 wikis)
 * '''Wikkii wikifarm December 2011''' backup (pending upload)
 * '''[https://archive.org/details/wikifarm-referata.com-20130824 Referata wikifarm (August 2013)]''' backup
-* '''[https://wikiapiary.com/wiki/WikiTeam_websites List of wikibackups]''' at WikiApiary (+13,000 wikis)
+* '''[https://wikiapiary.com/wiki/WikiTeam_websites List of wikibackups]''' at WikiApiary (20,000+ wikis)
 * '''[http://wikiindex.org/List_of_wikibackups List of wikibackups]''' at WikiIndex
 * Some wikis preserve pages deleted by Wikip/media community:
 ** '''[http://deletionpedia.dbatley.com DeletionPedia]''' saved [http://deletionpedia.dbatley.com/w/index.php?title=Special:Statistics 62,000+ deleted pages] from English Wikipedia ([http://archive.org/details/wiki-deletionpedia.dbatley.com backup])
