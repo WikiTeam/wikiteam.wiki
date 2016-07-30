@@ -5,6 +5,7 @@ Welcome to the '''WikiTeam''' documentation wiki! We are a group dedicated to ar
 * [[Home|Main Page]]
 * [[News]]
 * [[Tutorial]]
+* [http://wikiteam.readthedocs.io Developers docs]
 * [[FAQ]]
 * '''Software'''
 ** [https://github.com/WikiTeam/wikiteam/blob/master/dumpgenerator.py dumpgenerator.py] ([https://raw.githubusercontent.com/WikiTeam/wikiteam/master/dumpgenerator.py raw])
