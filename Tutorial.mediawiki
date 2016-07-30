@@ -2,6 +2,8 @@
 
 This is a tutorial to learn how to backup a wiki using WikiTeam tools. You can '''backup your wiki or any public wiki'''.
 
+You can read a documentation for developers in http://wikiteam.readthedocs.io
+
 = Generating a wiki backup =
 ==I have shell access to server==
 
