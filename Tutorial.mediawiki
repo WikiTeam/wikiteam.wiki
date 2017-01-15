@@ -131,7 +131,7 @@ If this doesn't work for you, check that dumps are in the same directory and fol
 == Manual publishing ==
 
 # [http://archive.org/create/ Create a new item] for each wiki.
-# Use wiki-DOMAIN as identifier and "Wiki - NAME" as title.
+# Use "wiki-DOMAIN" for the page URL and "Wiki - NAME" for the page title (technically, item identifier and title respectively).
 # Add "MediaWiki; wiki; wikiteam" as subject/keywords so that it's possible to find the item.
 # If possible, enter more info in the relevant fields, like the license of the wiki.
 # Follow the instructions to upload the archives.
