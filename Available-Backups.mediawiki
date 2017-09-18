@@ -31,7 +31,7 @@ Most backups include the XML with the full page histories and images. You need a
 Some wiki communities offer backups of their content (usually only wikitext, not images):
 
 * [https://dumps.wikimedia.org Wikipedia dumps] ([http://ftpmirror.your.org/pub/wikimedia/imagedumps/tarballs/ image dumps] finally too!)
-* [http://wiki-stats.wikia.com Wikia dumps]
+* [http://archiveteam.org/index.php?title=Wikia Wikia dumps] (partial)
 * [http://en.citizendium.org/wiki/CZ:Downloads Citizendium dumps] (only current revision, not full histories)
 * [http://en.gentoo-wiki.com/wiki/Gentoo_Linux_Wiki:Backup Gentoo Linux Wiki dumps]
 * [http://www.omegawiki.org/Development OmegaWiki dumps]
