@@ -3,4 +3,5 @@
 If you want to explore wiki communities, [http://code.google.com/p/wikievidens/ WikiEvidens] is a tool (under development) for statistical analysis and visualization of wikis. We recommend it!
 
 Publications that cite WikiTeam:
-* De Ruvo, Giuseppe; Santone, Antonella (2015). ''Analysing Wiki Quality using Probabilistic Model Checking''. Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE). Larnaca, Cyprus. IEEE. [https://doi.org/10.1109/WETICE.2015.18/ doi:10.1109/WETICE.2015.18]
+* De Ruvo, G. & Santone, A. (2015). ''Analysing Wiki Quality using Probabilistic Model Checking''. Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE). Larnaca, Cyprus. IEEE. [https://doi.org/10.1109/WETICE.2015.18/ doi:10.1109/WETICE.2015.18]
+* Yang, Z. & Nyberg, E. (2015). ''Leveraging Procedural Knowledge for Task-oriented Search''. Proceedings of the 38th International ACM SIGIR (pp. 513-522). Santiago, Chile. ACM. [https://doi.org/10.1145/2766462.2767744 doi:10.1145/2766462.2767744]
