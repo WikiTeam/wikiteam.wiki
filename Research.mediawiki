@@ -5,3 +5,4 @@ If you want to explore wiki communities, [http://code.google.com/p/wikievidens/ 
 Publications that cite WikiTeam:
 * De Ruvo, G. & Santone, A. (2015). ''Analysing Wiki Quality using Probabilistic Model Checking''. Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE). Larnaca, Cyprus. IEEE. [https://doi.org/10.1109/WETICE.2015.18/ doi:10.1109/WETICE.2015.18]
 * Yang, Z. & Nyberg, E. (2015). ''Leveraging Procedural Knowledge for Task-oriented Search''. Proceedings of the 38th International ACM SIGIR (pp. 513-522). Santiago, Chile. ACM. [https://doi.org/10.1145/2766462.2767744 doi:10.1145/2766462.2767744]
+* Laxström, N. & Kanner, A. (2015). ''Multilingual Semantic MediaWiki for Finno-Ugric dictionaries''. Proceedings of 1st International Workshop in Computational Linguistics for Uralic Languages (pp. 75-86). Tromsø, Norway. [https://doi.org/10.7557/5.3470 doi:10.7557/5.3470]
