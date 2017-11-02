@@ -3,4 +3,4 @@
 If you want to explore wiki communities, [http://code.google.com/p/wikievidens/ WikiEvidens] is a tool (under development) for statistical analysis and visualization of wikis. We recommend it!
 
 Publications that cite WikiTeam:
-* ''None for now''
+* De Ruvo, Giuseppe; Santone, Antonella (2015). ''Analysing Wiki Quality using Probabilistic Model Checking''. Enabling Technologies: Infrastructure for Collaborative Enterprises (WETICE). Larnaca, Cyprus. IEEE. [https://doi.org/10.1109/WETICE.2015.18/ doi:10.1109/WETICE.2015.18]
