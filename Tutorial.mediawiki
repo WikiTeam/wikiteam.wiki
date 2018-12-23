@@ -82,7 +82,7 @@ or
 
 2. Type this into your command line (GNU/Linux) to count ''`<title>`'' ''`<page>`'' ''`</page>`'' and ''`<revision>`'' ''`</revision>`'' XML tags:
 
-<tt><nowiki>grep "<title>" *.xml -c;grep "<page>" *.xml -c;grep "</page>" *.xml -c;grep "<revision>" *.xml -c;grep "</revision>" *.xml -c</nowiki></tt>
+<nowiki>grep "<title>" *.xml -c;grep "<page>" *.xml -c;grep "</page>" *.xml -c;grep "<revision>" *.xml -c;grep "</revision>" *.xml -c</nowiki>
 
 You should see something similar to this (not the actual numbers - the first three numbers should be the same and the last two should be the same as each other):
 * 580
