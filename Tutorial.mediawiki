@@ -21,6 +21,8 @@ You will need '''Python''': http://www.python.org/download/
 
 The dump generator will need to be run from a DOS or GNU/Linux command-line. If you encounter issues with missing dependencies, follow [https://github.com/WikiTeam/wikiteam/issues/252 this help guide].
 
+'''Currently does not work on Windows due to 2 separate issues: [does not work with the latest python v3.73]() and [earlier python v2.7 not supporting PIP on Windows](), see [here for a guide on running it through VirtualBox](#Running_Wikiteam_on_Windows_using_VirtualBox)'''
+
 ===Dump types===
 There are two types of backups that can be made: '''XML dumps''' (current and history) and '''image dumps'''. (But you can do both in one dump - see below.)
 
@@ -91,7 +93,12 @@ You should see something similar to this (not the actual numbers - the first thr
 * 5677
 * 5677
 
-If your first three numbers or your last two numbers are different, then, your XML dump is corrupt (it contains one or more unfinished `&lt;/page>` or `&lt;/revision>`). This is not common in small wikis, but large or very large wikis may fail at this due to truncated XML pages while exporting and merging. The solution is to remove the XML dump and resume (re-download, a bit boring, and it can fail again...), or if you don't care to lose the corrupt pages, exclude them with this script (TO DO).
+If your first three numbers or your last two numbers are different, then, your XML dump is corrupt (it contains one or more unfinished `&lt;/page>` or `&lt;/revision>`). This is not common in small wikis, but large or very large wikis may fail at this due to truncated XML pages while exporting and merging. The solution is to remove the XML dump and resume (re-download, a bit boring, and it can fail again...)
+
+====Fixing corruption====
+if you don't care to lose the corrupt pages, exclude them with this script (TO DO).
+
+Otherwise if you take note of when the download is interrupted and needs to be resumed by taking a screenshot or similar, you can search in the XML for that file name and check the  `&lt;page>` and `&lt;/page>` tags are opened and closed properly around the page and the two pages above and below it. If you encountered corruption what seems to be normal is that the page will be missing the end `&lt;/page>` tag and will have been downloaded again twice as one as a sort of Frankenstein page, you can end the tag properly and delete the second copy of it (on the original wiki you can visit the Special:Export page by hand and look up these 3 pages and compare that everything is how it should be, though hashes not being transferred for File: pages seems normal)
 
 ===Further steps: compression===
 After the wiki dump is complete, you will need to archive the files in the wikidump directory. The WikiTeam project uses the '''7-Zip''' file archiver. 7z is a compressed archive file format. We use it because it is free (the GNU LGPL license) and it has a high compression ratio. [http://en.wikipedia.org/wiki/7z Read about it] in Wikipedia. There is  software for [http://www.7-zip.org Windows] and [http://p7zip.sourceforge.net GNU/Linux] (''sudo apt-get install p7zip''). There are also graphical front-ends for archiving programs for both Windows and GNU/Linux. 
@@ -155,6 +162,41 @@ Skimming the output of the script is not very handy, but you can just rerun afte
 =I want to import an XML/image dump, how can I do it?=
 
 Read http://www.mediawiki.org/wiki/Manual:Importing_XML_dumps and http://www.mediawiki.org/wiki/Manual:ImportImages.php.
+
+=Running Wikiteam on Windows using VirtualBox=
+Due to [compatibility issues with the older version of Python used and Windows](#Requirements) at this time to run Wikiteam on Windows (the fork named "[Wikiteam for Windows](https://github.com/iSCInc/wikiteam-for-windows/releases)" has similar problems) you will need to run it through VirtualBox using an installation of GNU/Linux such as Ubuntu:
+
+Here is a step-by-step guide to helping with backing up and archiving the Internet's libraries!
+
+1. Install VirtualBox (confirmed working with [version 6.0.8](https://download.virtualbox.org/virtualbox/6.0.8/VirtualBox-6.0.8-130520-Win.exe))
+2. Download an install ISO of Ubuntu Server (graphical Ubuntu seems to only load a black screen), confirmed working with [Ubuntu 18.04.2 LTS download](http://releases.ubuntu.com/18.04.2/ubuntu-18.04.2-live-server-amd64.iso)
+2. Run VirtualBox, click make new Machine, select Ubuntu and select your install ISO into the virtual CD/DVD drive before starting the Machine, detailed guides to getting it working on Windows [here (step 1)](https://web.archive.org/web/20190517231325/https://help.ubuntu.com/community/VirtualBox#Installing_Virtualbox_in_Windows) and [here (step 2)](http://archive.today/2016.12.28-195635/https://help.ubuntu.com/community/Ubuntu_as_Guest_OS)
+
+***All links above and below, including download links, can be searched on Wayback Machine or Archive.today if they fall to Link Rot (or [Robots.txt exclusion](https://www.archiveteam.org/index.php?title=Robots.txt) in the case of the former)***
+
+Once installed:
+1. Type this in the VirtualBox: git clone https://github.com/wikiteam/wikiteam.git
+2. Type this in the VirtualBox: sudo apt install python-pip
+3. Type this in the VirtualBox: pip install --upgrade -r requirements.txt
+4. Type this in the VirtualBox: cd wikiteam
+5. Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.com/w/api.php --xml --images
+6. Type this in the VirtualBox: pip install --upgrade -r requirements.txt
+7. Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.com/w/api.php --xml --images
+-- IF INTERRUPTED: --
+8. Type this in the VirtualBox: ls
+9. Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.com/w/api.php --xml --images --resume --path=PUTFOLDERNAMEHERE-wikidump
+10. Check integrity, see below:
+11. When done checking integrity, copy the 7z to your computer (important to keep files in the 7z as if your Windows computer uses NTFS it will overwrite filenames that are the same letters with different capitalisation, which wikis allow for articles), detailed instructions:
+11a) https://unix.stackexchange.com/questions/16199/how-to-transfer-files-from-windows-to-ubuntu-on-virtualbox
+11b) Type this in the VirtualBox: sudo apt-get install virtualbox-guest-utils
+11c) Type this in the VirtualBox (needs the ubuntu user's password): sudo mkdir guest_share
+11d) make a folder on your computer such as c:\host_share\
+11e) shut down ubuntu on Virtualbox, then on virtualbox rightclick the ubuntu "machine" for Settings, go to the Shared Folders tab then add the folder host_share and tick auto-mount box, then Ok and save changes.
+11f) start up unbuntu on Virtualbox, type in: sudo mount -t vboxsf host_share guest_share
+11g) Type this in the VirtualBox: ls, then type cd guest_share, then type ls again - files put in either folder by either computer will be visible to both
+11h) Follow [the tutorial on this page to make a 7z archive of your dump](#Further_steps_compression) (if disk is too small, [resize with this guide](https://www.howtogeek.com/312456/how-to-convert-between-fixed-and-dynamic-disks-in-virtualbox/) and [this guide](https://technology.amis.nl/2017/01/30/ubuntu-vm-virtualbox-increase-size-disk-make-smaller-exports-distribution/) then [increase the partition with a Gparted LiveCD](http://derekmolloy.ie/resize-a-virtualbox-disk/) )
+11i) Type this in the VirtualBox: mv domainhere-2numericdatehere-wikidump.7z ../guest_share
+11j) Look in your guest_share folder on your real computer, the 7z archive will be there, move on to [Publishing the dump](#Publishing_the_dump)
 
 =Further help=
 Remember you always can see the inline help with ''--help'' parameter.
