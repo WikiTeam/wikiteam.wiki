@@ -13,15 +13,13 @@ If you have shell access on the web server, follow the instructions on this page
 
 If you have no shell access, then use the WikiTeam [https://github.com/WikiTeam/wikiteam/blob/master/dumpgenerator.py dumpgenerator.py] ([https://raw.githubusercontent.com/WikiTeam/wikiteam/master/dumpgenerator.py download]), available in the [https://github.com/WikiTeam/wikiteam repository].
 
-There is also [https://wikiapiary.com/wiki/DUMPME WikiApiary's "DUMPME"/"Websites/WikiTeam/Unarchived wikis" page] or their [https://wikiapiary.com/wiki/Category:Website_not_archived Category:Website not archived page] for '''thousands wikis you can help archive''', for which our wonderful friends of WikiApiary could not find a dump.
+There are '''[https://wikiapiary.com/wiki/Category:Website_not_archived thousands wikis you can help archive]''', for which our wonderful friends of WikiApiary could not find a dump.
 
 ===Requirements===
 
 You will need '''Python''': http://www.python.org/download/
 
 The dump generator will need to be run from a DOS or GNU/Linux command-line. If you encounter issues with missing dependencies, follow [https://github.com/WikiTeam/wikiteam/issues/252 this help guide].
-
-Currently does not work on Windows for 2 different reasons: [https://github.com/WikiTeam/wikiteam/issues/341 '''does not work with the latest python v3.73''' and the other reason being that '''earlier python v2.7 doesn't support PIP on Windows'''], so see '''[[Tutorial#Running_Wikiteam_on_Windows_using_VirtualBox|see here for a guide on running it through VirtualBox on Windows]]'''.
 
 ===Dump types===
 There are two types of backups that can be made: '''XML dumps''' (current and history) and '''image dumps'''. (But you can do both in one dump - see below.)
@@ -164,41 +162,6 @@ Skimming the output of the script is not very handy, but you can just rerun afte
 =I want to import an XML/image dump, how can I do it?=
 
 Read http://www.mediawiki.org/wiki/Manual:Importing_XML_dumps and http://www.mediawiki.org/wiki/Manual:ImportImages.php.
-
-=Running Wikiteam on Windows using VirtualBox=
-Due to compatibility issues with the older version of Python used and Windows detailed in [[Tutorial#Requirements|the Requirements section]], currently at this time to run Wikiteam on Windows ''(the out of date fork named "[https://github.com/iSCInc/wikiteam-for-windows Wikiteam for Windows]" has similar problems and will not help)'' you will need to run it through VirtualBox with an installation of GNU/Linux such as Ubuntu:
-
-'''Here is a step-by-step guide to helping with backing up and archiving the Internet's libraries!'''
-
-# Install VirtualBox (confirmed working with [https://download.virtualbox.org/virtualbox/6.0.8/VirtualBox-6.0.8-130520-Win.exe version 6.0.8])
-# Download an install ISO of Ubuntu Server (graphical Ubuntu seems to only load a black screen), confirmed working with [http://releases.ubuntu.com/18.04.2/ubuntu-18.04.2-live-server-amd64.iso Ubuntu 18.04.2 LTS download]
-# Run VirtualBox, click make new Machine, select Ubuntu and select your install ISO into the virtual CD/DVD drive before starting the Machine, detailed guides to getting it working on Windows [https://web.archive.org/web/20190517231325/https://help.ubuntu.com/community/VirtualBox#Installing_Virtualbox_in_Windows here (step 1)] and [http://archive.today/2016.12.28-195635/https://help.ubuntu.com/community/Ubuntu_as_Guest_OS here (step 2)]
-
-'''<nowiki>***</nowiki> All links above and below, including download links, can be searched on Wayback Machine or Archive.today if they fall to Link Rot (or [https://www.archiveteam.org/index.php?title=Robots.txt Robots.txt exclusion] in the case of the former) <nowiki>***</nowiki>'''
-
-Once installed:
-# Type this in the VirtualBox: git clone https://github.com/wikiteam/wikiteam.git
-# Type this in the VirtualBox: sudo apt install python-pip
-# Type this in the VirtualBox: pip install --upgrade -r requirements.txt
-# Type this in the VirtualBox: cd wikiteam
-# Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.COM/w/api.php --xml --images
-# Type this in the VirtualBox: pip install --upgrade -r requirements.txt
-# Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.COM/w/api.php --xml --images
----- IF INTERRUPTED: ----
-# Type this in the VirtualBox: ls
-# Type this in the VirtualBox: python dumpgenerator.py --api=https://WIKIGOESHERE.COM/w/api.php --xml --images --resume --path=PUTFOLDERNAMEHERE-wikidump
---------
-# Follow instructions in [[Tutorial#Checking_dump_integrity|Checking dump integrity section]].
-# When done checking integrity, read the [[Tutorial#Further_steps_compression|compression section]] on this page to make a 7z archive of your dump (if disk is too small, [https://www.howtogeek.com/312456/how-to-convert-between-fixed-and-dynamic-disks-in-virtualbox/ resize with this guide] and [https://technology.amis.nl/2017/01/30/ubuntu-vm-virtualbox-increase-size-disk-make-smaller-exports-distribution/ this guide] then [http://derekmolloy.ie/resize-a-virtualbox-disk/ increase the partition with a Gparted LiveCD]).
-# Copy the 7z from the Virtualbox to your real computer (important to keep files in the 7z as if your Windows computer uses NTFS it will overwrite filenames that are the same letters with different capitalisation, which wikis allow for articles and files), detailed instructions from [https://unix.stackexchange.com/questions/16199/how-to-transfer-files-from-windows-to-ubuntu-on-virtualbox here]:
-# Type this in the VirtualBox: sudo apt-get install virtualbox-guest-utils
-# Type this in the VirtualBox (needs the ubuntu user's password): sudo mkdir guest_share
-# make a folder on your computer such as c:\host_share\
-# shut down ubuntu on Virtualbox, then on virtualbox rightclick the ubuntu "machine" for Settings, go to the Shared Folders tab then add the folder host_share and tick auto-mount box, then Ok and save changes.
-# start up unbuntu on Virtualbox, type in: sudo mount -t vboxsf host_share guest_share
-# Type this in the VirtualBox: ls, then type cd guest_share, then type ls again - files put in either folder by either computer will be visible to both
-# Type this in the VirtualBox: mv domainhere-2numericdatehere-wikidump.7z ../guest_share
-# Look in your guest_share folder on your real computer, the 7z archive will be there, '''now read the [[Tutorial#Publishing_the_dump|Publishing the dump section]]'''.
 
 =Further help=
 Remember you always can see the inline help with ''--help'' parameter.
