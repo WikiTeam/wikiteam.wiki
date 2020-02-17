@@ -20,6 +20,7 @@
 * '''[https://archive.org/details/wikimediacommons Wikimedia Commons Grab]''' (2004-2016)
 * '''[https://archive.org/details/wiki-encitizendiumorg Citizendium 2012-04-15]''' dump (full history)
 * '''[https://archive.org/details/wikia_dump_20121204 Wikia wikifarm January 2013]''' backup (34,174 wikis)
+* '''[https://archive.org/details/wikia_dump_20200214 Wikia wikifarm February 2020]''' backup (390,000+ wikis)
 * '''[https://archive.org/details/wikifarm-orain.org-20130824 Orain.org wikifarm (August 2013)]''' backup (16 wikis)
 * '''[https://archive.org/details/wikifarm-miraheze.org-20160930 Miraheze.org wikifarm (September 2016)]''' backup (685 wikis)
 * We are working on many more. Do you want to help? [https://groups.google.com/group/wikiteam-discuss Talk with us] and join to the '''[[TaskForce]]'''.
