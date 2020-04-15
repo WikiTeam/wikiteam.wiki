@@ -22,6 +22,8 @@ There are [http://wikiindex.org thousands] [http://www.mediawiki.org/wiki/Sites_
 
 = Current events =
 The last '''news''' (follow us on [https://twitter.com/_WikiTeam Twitter] too!):
+* 2020-02-26: The [https://archive.org/details/wikiteam?and%5B%5D=subject%3A%22MediaWiki%22&sort=-publicdate MediaWiki dumps in the WikiTeam collection] at Internet Archive have passed the 30,000 wikis milestone. The entire collection now has over 260,000 items.
+* 2020-02-14: We published a [https://archive.org/details/wikia_dump_20200214 complete dump of Wikia wikis' history], the first ever, thanks to the new version of dumpgenerator (0.4.0-alpha). It's over 5 TB of XML (when uncompressed).
 * 2014-02-14: Today, [https://archive.org/details/wikiteam WikiTeam collection] at Internet Archive has surpassed the 10,000 wikis milestone. We love wikis. Happy Valentine's Day!
 * 2013-10-14: WikiTeam has just finished archiving all [https://commons.wikimedia.org Wikimedia Commons] files up to 2012 on the [https://archive.org/details/wikimediacommons Internet Archive]. About 24 TB of content.
 * 2013-03-17: Niklas Laxström has kindly provided a [https://archive.org/details/wiki-translatewikinet_w dump of translatewiki.net] (13th biggest wiki by number of pages).
