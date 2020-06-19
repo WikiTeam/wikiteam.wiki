@@ -108,16 +108,16 @@ You can use a graphical front-end to compress and archive the files, or run one 
 * For XML only:
 
 <span>
-    7z a domainorg-20110520-history.xml.7z domainorg-20110520-wikidump/*
+    7z a domainorg-20110520-history.xml domainorg-20110520-wikidump/*
 </span>
 
-* For both XML and images
+* For the whole folder including all files and images
 
 <span>
-    7z a domainorg-20110520-wikidump.7z domainorg-20110520-wikidump/*
+    7z a -r domainorg-20110520-wikidump domainorg-20110520-wikidump/*
 </span>
 
-It is suggested that you use the following file-naming convention: domainorg-20110520-history.xml.7z - where "domainorg" is the domain name, "20110520" is the date the dump was started. (You can use the domain name and date from the directory that was created when the dump was started.)
+It is suggested that you use the following file-naming convention: domainorg-20110520-history.xml - where "domainorg" is the domain name, "20110520" is the date the dump was started. (You can use the domain name and date from the directory that was created when the dump was started.)
 
 === Automatic ===
 
