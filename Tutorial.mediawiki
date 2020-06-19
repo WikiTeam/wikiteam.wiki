@@ -108,10 +108,10 @@ You can use a graphical front-end to compress and archive the files, or run one 
 * For XML only:
 
 <span>
-    7z a domainorg-20110520-history.xml domainorg-20110520-wikidump/*
+    7z a domainorg-20110520-history.xml domainorg-20110520-wikidump/*.xml
 </span>
 
-* For the whole folder including all files and images
+* For the whole folder including all files and subfolders:
 
 <span>
     7z a -r domainorg-20110520-wikidump domainorg-20110520-wikidump/*
