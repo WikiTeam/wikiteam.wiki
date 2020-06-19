@@ -101,7 +101,7 @@ Otherwise if you take note of when the download is interrupted and needs to be r
 If you encountered corruption, what seems to be normal is that the page will be missing the end &lt;/page> tag and will have been downloaded again twice as one as a sort of Frankenstein page - you can end the tag properly and delete the second copy of the page (on the original wiki you can visit the Special:Export page by hand and look up these 3 pages and compare that everything is how it should be, though hashes not being transferred for "File:" pages seems normal).
 
 ===Further steps: compression===
-After the wiki dump is complete, you will need to archive the files in the wikidump directory. The WikiTeam project uses the '''7-Zip''' file archiver. 7z is a compressed archive file format. We use it because it is free (the GNU LGPL license) and it has a high compression ratio. [http://en.wikipedia.org/wiki/7z Read about it] in Wikipedia. There is  software for [http://www.7-zip.org Windows] and [http://p7zip.sourceforge.net GNU/Linux] (''sudo apt-get install p7zip''). There are also graphical front-ends for archiving programs for both Windows and GNU/Linux. 
+After the wiki dump is complete, you will need to archive the files in the wikidump directory. The WikiTeam project uses the '''7-Zip''' file archiver. 7z is a compressed archive file format. We use it because it is free (the GNU LGPL license) and it has a high compression ratio. [http://en.wikipedia.org/wiki/7z Read about it] in Wikipedia. There is  a version for [http://p7zip.sourceforge.net GNU/Linux] (''sudo apt-get install p7zip''). There are also a graphical front-end. 
 
 You can use a graphical front-end to compress and archive the files, or run one of these commands:
 
