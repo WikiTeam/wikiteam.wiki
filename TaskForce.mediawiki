@@ -13,7 +13,7 @@ Download a list (every list has 100 wikis):
 
 And use the following scripts to backup the wikis:
 
-  * [https://raw.githubusercontent.com/WikiTeam/wikiteam/master/batchdownload/launcher.py launcher.py]
+  * [https://raw.githubusercontent.com/WikiTeam/wikiteam/master/launcher.py launcher.py]
   * [https://raw.githubusercontent.com/WikiTeam/wikiteam/master/dumpgenerator.py dumpgenerator.py]
 
 After downloading a list and both scripts in the same directory, you can do: '''python launcher.py mylist.txt'''
