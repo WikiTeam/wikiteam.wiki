@@ -10,6 +10,7 @@ You need GNU/Linux, Python and p7zip-full (''sudo apt-get install p7zip-full'').
 Download a list (every list has 100 wikis):
 
   * Choose one from [https://github.com/WikiTeam/wikiteam/tree/master/batchdownload 000 to 073]
+EDIT: the files taskforce/list000 to taskforce/list073 appears to have been replaced by taskforce/mediawikis_done_2014 .  were they all archived up to 2014, then?
 
 And use the following scripts to backup the wikis:
 
