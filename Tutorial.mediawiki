@@ -121,7 +121,7 @@ It is suggested that you use the following file-naming convention: domainorg-201
 
 === Automatic ===
 
-[https://github.com/WikiTeam/wikiteam/blob/master/batchdownload/launcher.py launcher.py] does all this automatically for you; especially useful for multiple wikis at once (it takes a text list of wikis as input): see "Download a list of wikis" below.
+[https://github.com/WikiTeam/wikiteam/blob/master/launcher.py launcher.py] does all this automatically for you; especially useful for multiple wikis at once (it takes a text list of wikis as input): see "Download a list of wikis" below.
 
 =Publishing the dump=
 And of course, you then have to release your dumps! You can easily do so on the [https://archive.org/details/wikiteam Internet Archive's wikiteam collection]. [http://archive.org/account/login.php Login] or register first.
