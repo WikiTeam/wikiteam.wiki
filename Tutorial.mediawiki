@@ -13,7 +13,7 @@ If you have shell access on the web server, follow the instructions on this page
 
 If you have no shell access, then use the WikiTeam [https://github.com/WikiTeam/wikiteam/blob/master/dumpgenerator.py dumpgenerator.py] ([https://raw.githubusercontent.com/WikiTeam/wikiteam/master/dumpgenerator.py download]), available in the [https://github.com/WikiTeam/wikiteam repository].
 
-There are '''[https://wikiapiary.com/wiki/Category:Website_not_archived thousands wikis you can help archive]''', for which our wonderful friends of WikiApiary could not find a dump.
+There are '''[https://wikiapiary.com/wiki/Category:Website_not_archived thousands of wikis you can help archive]''', for which our wonderful friends of WikiApiary could not find a dump.
 
 ===Requirements===
 
